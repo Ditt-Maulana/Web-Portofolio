@@ -1,0 +1,465 @@
+/* ===== ADVANCED EFFECTS CSS ===== */
+
+/* ===== GLOW EFFECTS ===== */
+.glow-purple {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+    transition: box-shadow 0.3s ease;
+}
+
+.glow-purple:hover {
+    box-shadow: 0 0 40px rgba(168, 85, 247, 0.8);
+}
+
+.glow-pink {
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.5);
+    transition: box-shadow 0.3s ease;
+}
+
+.glow-pink:hover {
+    box-shadow: 0 0 40px rgba(236, 72, 153, 0.8);
+}
+
+/* ===== NEON TEXT EFFECT ===== */
+.neon-text {
+    color: #fff;
+    text-shadow: 
+        0 0 5px #a855f7,
+        0 0 10px #a855f7,
+        0 0 15px #a855f7,
+        0 0 20px #a855f7;
+    animation: neon-pulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes neon-pulse {
+    from {
+        text-shadow: 
+            0 0 5px #a855f7,
+            0 0 10px #a855f7,
+            0 0 15px #a855f7,
+            0 0 20px #a855f7;
+    }
+    to {
+        text-shadow: 
+            0 0 2px #a855f7,
+            0 0 5px #a855f7,
+            0 0 8px #a855f7,
+            0 0 12px #a855f7;
+    }
+}
+
+/* ===== PARTICLE EFFECT ===== */
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #a855f7;
+    border-radius: 50%;
+    animation: particle-float 6s ease-in-out infinite;
+}
+
+@keyframes particle-float {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+
+/* ===== MAGNETIC EFFECT ===== */
+.magnetic {
+    transition: transform 0.3s ease;
+}
+
+.magnetic:hover {
+    transform: scale(1.05);
+}
+
+/* ===== LIQUID EFFECT ===== */
+.liquid-bg {
+    background: linear-gradient(45deg, #a855f7, #ec4899, #a855f7);
+    background-size: 400% 400%;
+    animation: liquid-flow 8s ease infinite;
+}
+
+@keyframes liquid-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== GLASSMORPHISM ===== */
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== HOVER LIFT EFFECT ===== */
+.hover-lift {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(168, 85, 247, 0.3);
+}
+
+/* ===== RIPPLE EFFECT ===== */
+.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.ripple:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* ===== TYPING ANIMATION ===== */
+.typing-animation {
+    overflow: hidden;
+    border-right: 2px solid #a855f7;
+    white-space: nowrap;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #a855f7; }
+}
+
+/* ===== MORPHING SHAPES ===== */
+.morph-shape {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(45deg, #a855f7, #ec4899);
+    border-radius: 50%;
+    animation: morph 4s ease-in-out infinite;
+}
+
+@keyframes morph {
+    0%, 100% {
+        border-radius: 50%;
+        transform: rotate(0deg);
+    }
+    25% {
+        border-radius: 25%;
+        transform: rotate(90deg);
+    }
+    50% {
+        border-radius: 0%;
+        transform: rotate(180deg);
+    }
+    75% {
+        border-radius: 25%;
+        transform: rotate(270deg);
+    }
+}
+
+/* ===== WAVE EFFECT ===== */
+.wave {
+    position: relative;
+    overflow: hidden;
+}
+
+.wave::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: wave 2s infinite;
+}
+
+@keyframes wave {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* ===== BREATHING EFFECT ===== */
+.breathing {
+    animation: breathe 4s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* ===== SHIMMER EFFECT ===== */
+.shimmer {
+    position: relative;
+    overflow: hidden;
+}
+
+.shimmer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* ===== BOUNCE EFFECT ===== */
+.bounce-in {
+    animation: bounceIn 1s ease-out;
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.3);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    70% {
+        transform: scale(0.9);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ===== SLIDE IN EFFECTS ===== */
+.slide-in-left {
+    animation: slideInLeft 1s ease-out;
+}
+
+.slide-in-right {
+    animation: slideInRight 1s ease-out;
+}
+
+.slide-in-up {
+    animation: slideInUp 1s ease-out;
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* ===== ROTATE EFFECTS ===== */
+.rotate-in {
+    animation: rotateIn 1s ease-out;
+}
+
+@keyframes rotateIn {
+    from {
+        transform: rotate(-200deg);
+        opacity: 0;
+    }
+    to {
+        transform: rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* ===== ZOOM EFFECTS ===== */
+.zoom-in {
+    animation: zoomIn 1s ease-out;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ===== FLIP EFFECTS ===== */
+.flip-in {
+    animation: flipIn 1s ease-out;
+}
+
+@keyframes flipIn {
+    from {
+        transform: perspective(400px) rotateY(90deg);
+        opacity: 0;
+    }
+    to {
+        transform: perspective(400px) rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+/* ===== CUSTOM CURSOR ===== */
+.custom-cursor {
+    width: 20px;
+    height: 20px;
+    background: #a855f7;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.1s ease;
+}
+
+.custom-cursor.hover {
+    transform: scale(2);
+    background: #ec4899;
+}
+
+/* ===== SCROLL INDICATOR ===== */
+.scroll-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #a855f7, #ec4899);
+    z-index: 10000;
+    transition: width 0.1s ease;
+}
+
+/* ===== LOADING DOTS ===== */
+.loading-dots {
+    display: inline-block;
+}
+
+.loading-dots::after {
+    content: '';
+    animation: dots 1.5s steps(5, end) infinite;
+}
+
+@keyframes dots {
+    0%, 20% { content: ''; }
+    40% { content: '.'; }
+    60% { content: '..'; }
+    80%, 100% { content: '...'; }
+}
+
+/* ===== RESPONSIVE EFFECTS ===== */
+@media (max-width: 768px) {
+    .morph-shape {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .neon-text {
+        text-shadow: 
+            0 0 3px #a855f7,
+            0 0 6px #a855f7,
+            0 0 9px #a855f7;
+    }
+    
+    .glass-card {
+        backdrop-filter: blur(10px);
+    }
+}
+
+@media (max-width: 480px) {
+    .morph-shape {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .custom-cursor {
+        display: none;
+    }
+}
+
+/* ===== PREFERS REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+    .particle,
+    .breathing,
+    .shimmer,
+    .wave,
+    .morph-shape,
+    .neon-text {
+        animation: none;
+    }
+    
+    .hover-lift:hover {
+        transform: none;
+    }
+}
+
+/* ===== DARK MODE SUPPORT ===== */
+@media (prefers-color-scheme: dark) {
+    .glass-card {
+        background: rgba(0, 0, 0, 0.2);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* ===== HIGH CONTRAST MODE ===== */
+@media (prefers-contrast: high) {
+    .glow-purple,
+    .glow-pink {
+        box-shadow: 0 0 10px currentColor;
+    }
+    
+    .neon-text {
+        text-shadow: 0 0 5px currentColor;
+    }
+} 

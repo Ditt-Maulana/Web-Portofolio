@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Modern - Tentang Saya</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="effects.css">
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900 text-white overflow-x-hidden">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="fixed inset-0 bg-black z-[9999] flex items-center justify-center">
+        <div class="text-center breathing">
+            <div class="animate-spin rounded-full h-16 w-16 border-t-4 border-purple-500 mx-auto mb-4 morph-shape"></div>
+            <p class="text-xl font-semibold neon-text"><Legend></Legend></p>
+        </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-black/20 backdrop-blur-md z-50 border-b border-white/10 liquid-bg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent glow-purple">
+                    Web Portfolio
+                </a>
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#beranda" class="nav-link hover:text-purple-400 transition-all duration-300">Beranda</a>
+                    <a href="#tentang" class="nav-link hover:text-purple-400 transition-all duration-300">Tentang</a>
+                    <a href="#portfolio" class="nav-link hover:text-purple-400 transition-all duration-300">Project</a>
+                    <a href="#skill" class="nav-link hover:text-purple-400 transition-all duration-300">Minat</a>
+                    <a href="#kontak" class="nav-link hover:text-purple-400 transition-all duration-300">Kontak</a>
+                </div>
+                <button class="mobile-menu-button lg:hidden text-2xl shimmer">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden fixed w-full bg-black/95 backdrop-blur-md z-40 top-16 wave">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col space-y-6">
+                <a href="#beranda" class="mobile-nav-link magnetic">Beranda</a>
+                <a href="#tentang" class="mobile-nav-link magnetic">Tentang</a>
+                <a href="#portfolio" class="mobile-nav-link magnetic">Portfolio</a>
+                <a href="#skill" class="mobile-nav-link magnetic">Skill</a>
+                <a href="#kontak" class="mobile-nav-link magnetic">Kontak</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+        <section id="home" class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+            <div data-aos="fade-up">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent neon-text">
+                   WELCOME TO MY WEBSITE
+                </h1>
+            </div>
+        
+            <div data-aos="fade-up" data-aos-delay="144">
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto typing-animation">
+                    Halo, perkenalkan nama saya Aditya Iman Maulana
+                </p>
+            </div>
+        
+            <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="400">
+                <a href="#portfolio" class="btn-primary ripple" aria-label="Lihat Portfolio">
+                    <i class="fas fa-eye mr-2"></i>Lihat Portfolio
+                </a>
+                <a href="#kontak" class="btn-secondary ripple" aria-label="Hubungi Saya">
+                    <i class="fas fa-envelope mr-2"></i>Hubungi Saya
+                </a>
+            </div>
+        </section>
+        
+
+        <!-- Tentang Section -->
+        <section id="tentang" class="section py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-16 neon-text" data-aos="fade-up">
+                   
+                    <div class="morph-shape mx-auto mt-4"></div>
+                </h2>
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6 slide-in-left" data-aos="fade-right">
+                        <h3 class="text-2xl font-semibold text-purple-400">Tentang Saya</h3>
+                        <p class="text-gray-300 leading-relaxed">
+                            Halo, perkenalkan saya Aditya Iman Maulana. 
+                            Saya adalah seorang mahasiswa baru di Universitas Dian Nuswantoro (Udinus).
+                            Saya berkuliah di Udinus Fakultas Ilmu Komputer dengan program studi Teknik Informatika.
+                            Saya memiliki minat dalam bidang pengembangan web, pengembangan aplikasi mobile, dan pengembangan game.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4">
+                                                <div class="stat-card glow-purple hover-lift">
+                        <h4 class="text-3xl font-bold text-purple-400">1 Bulan -+</h4>
+                        <p class="text-gray-400">Matrikulasi</p>
+                    </div>
+                    <div class="stat-card glow-pink hover-lift">
+                        <h4 class="text-3xl font-bold text-purple-400">5+</h4>
+                        <p class="text-gray-400">Tugas Selesai</p>
+                    </div>
+                        </div>
+                    </div>
+                    <div class="relative slide-in-right" data-aos="fade-left">
+                        <div class="card-3d glass-card hover-lift">
+                            <img src="asset/foto3.jpg" alt="About" class="w-full h-80 object-cover rounded-2xl shadow-2xl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-16 neon-text" data-aos="fade-up">
+                    Project
+                    <div class="morph-shape mx-auto mt-4"></div>
+                </h2>
+                <div class="portfolio-slider" data-aos="fade-up">
+                    <div class="swiper-container">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="portfolio-card glass-card hover-lift slide-in-up">
+                                    <div class="portfolio-image">
+                                        <img src="https://github.com/Ditt-Maulana/Web-Portfolio/blob/main/asset/Screenshot_16-9-2024_23257_.jpeg?raw=true" alt="Project 1">
+                                        <div class="portfolio-overlay">
+                                            <h3 class="text-xl font-semibold mb-2">Web Portfolio</h3>
+                                            <p class="text-gray-300 mb-4">Web Portfolio dengan HTML, CSS, dan JSS</p>
+                                            <div class="flex gap-2">
+                                                <span class="tech-tag glow-purple">HTML</span>
+                                                <span class="tech-tag glow-purple">CSS</span>
+                                                <span class="tech-tag glow-purple">JSS</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="portfolio-card glass-card hover-lift slide-in-up">
+                                    <div class="portfolio-image">
+                                        <img src="https://github.com/Ditt-Maulana/Web-Portfolio/blob/main/asset/port.jpeg?raw=true" alt="Project 2">
+                                        <div class="portfolio-overlay">
+                                            <h3 class="text-xl font-semibold mb-2">Landing Page</h3>
+                                            <p class="text-gray-300 mb-4">Landing Page dengan HTML, CSS, dan JSS</p>
+                                            <div class="flex gap-2">
+                                                <span class="tech-tag glow-pink">HTML</span>
+                                                <span class="tech-tag glow-pink">CSS3</span>
+                                                <span class="tech-tag glow-pink">JSS</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="portfolio-card glass-card hover-lift slide-in-up">
+                                    <div class="portfolio-image">
+                                        <img src="asset/web.png" alt="Project 3">
+                                        <div class="portfolio-overlay">
+                                            <h3 class="text-xl font-semibold mb-2">Web Kelas</h3>
+                                            <p class="text-gray-300 mb-4">Web Kelas dengan Node.js dan React</p>
+                                            <div class="flex gap-2">
+                                                <span class="tech-tag glow-purple">NODE.JS</span>
+                                                <span class="tech-tag glow-purple">REACT</span>
+                                                <span class="tech-tag glow-purple">VITE</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skill Section -->
+        <section id="skill" class="section py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-16 neon-text" data-aos="fade-up">
+                    MINAT SAYA
+                    <div class="morph-shape mx-auto mt-4"></div>
+                </h2>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="skill-icon shimmer">
+                            <i class="fab fa-react text-4xl text-blue-400"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">React</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="skill-icon shimmer">
+                            <i class="fab fa-node-js text-4xl text-green-400"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">Node.js</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="skill-icon shimmer">
+                            <i class="fab fa-js-square text-4xl text-yellow-400"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">JavaScript</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="skill-icon shimmer">
+                            <i class="fab fa-python text-4xl text-blue-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">Python</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5 text-4xl text-orange-400"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">HTML5</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt text-4xl text-blue-400"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">CSS3</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt text-4xl text-red-400"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">Git</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card glass-card hover-lift bounce-in" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="skill-icon">
+                            <i class="fab fa-docker text-4xl text-blue-500"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mt-4">Docker</h3>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak" class="section py-20">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-16 neon-text" data-aos="fade-up">
+                    Hubungi Saya
+                    <div class="morph-shape mx-auto mt-4"></div>
+                </h2>
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <div class="space-y-8" data-aos="fade-right">
+                        <div class="contact-info zoom-in">
+                            <h3 class="text-2xl font-semibold mb-6 text-purple-400">Mari Berkolaborasi</h3>
+                            <p class="text-gray-300 mb-8">
+                                Saya selalu terbuka untuk project baru dan kolaborasi yang menarik. 
+                                Jangan ragu untuk menghubungi saya!
+                            </p>
+                            <div class="space-y-4">
+                                <div class="contact-item magnetic">
+                                    <i class="fas fa-envelope text-purple-400 mr-3"></i>
+                                    <span>gaharu0473@.com</span>
+                                </div>
+                                <div class="contact-item magnetic">
+                                    <i class="fas fa-phone text-purple-400 mr-3"></i>
+                                    <span>+62 852-9076-2822</span>
+                                </div>
+                                <div class="contact-item magnetic">
+                                    <i class="fas fa-map-marker-alt text-purple-400 mr-3"></i>
+                                    <span>Kota Semarang, Indonesia</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links rotate-in">
+                            <h4 class="text-lg font-semibold mb-4">Follow Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/Ditt-Maulana" class="social-link wave">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.linkedin.com/in/Ditt Maulana/" class="social-link wave">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="https://wa.me/6285290762822" class="social-link wave">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                                <a href="https://www.instagram.com/adi7_ya_/" class="social-link wave">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://www.tiktok.com/@adtzen" class="social-link wave">
+                                    <i class="fab fa-tiktok"></i>   
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form flip-in" data-aos="fade-left">
+                        <form class="space-y-6">
+                            <div class="form-group">
+                                <input type="text" placeholder="Nama Lengkap" class="form-input shimmer" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Email" class="form-input shimmer" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Subjek" class="form-input shimmer" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Pesan" rows="5" class="form-input shimmer" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary w-full glow-purple ripple">
+                                <i class="fas fa-paper-plane mr-2"></i>Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black/50 border-t border-white/10 py-8 liquid-bg">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400 breathing">
+                © 2025 Portfolio. Dibuat dengan ❤️ dan teknologi modern.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
